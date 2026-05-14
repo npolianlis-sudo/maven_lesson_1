@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: workout-planner
+    name: golf-swing-tracker
     env: python
     plan: free
     rootDir: backend
@@ -14,17 +14,5 @@ services:
     envVars:
       - key: PYTHON_VERSION
         value: 3.11.9
-      - key: OPENAI_API_KEY
-        sync: false
-      - key: OPENROUTER_API_KEY
-        sync: false
-      - key: OPENROUTER_MODEL
-        value: openai/gpt-4o-mini
-      - key: ENABLE_RAG
-        value: "0"
-      - key: TAVILY_API_KEY
-        sync: false
-      - key: ARIZE_SPACE_ID
-        sync: false
-      - key: ARIZE_API_KEY
+      - key: ANTHROPIC_API_KEY
         sync: false
